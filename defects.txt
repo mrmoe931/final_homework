@@ -14,9 +14,14 @@
 6. TIME – Выводит или устанавливает системное время
 7. 202 4 поменяно на 2026
 Файл mac.html.
-1. ...
-2. ...
-
+1. Терминал MaOS исправлено на Терминал macOS
+2. Present working directory изменено на Print working directory
+3. mv — Make directory исправлено на mv — Move
+4. mkdir — Move	исправлено на mkdir — Make directory
+5. расфшифровывается исправлено на расшифровывается
+6. как "Move" добавлен пробел 
+7. Удаление файла командой mv. Для удаления используется команда rm
+8. 2024 исправлен на 2026
 Файл git.html
 1. List files in the directory изменено на List
 2. Present working directory изменено на Print working directory
